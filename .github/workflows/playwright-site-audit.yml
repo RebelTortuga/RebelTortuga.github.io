@@ -23,7 +23,7 @@ on:
       - '.github/workflows/playwright-site-audit.yml'
 jobs:
   audit:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     timeout-minutes: 15
     permissions:
       contents: read
